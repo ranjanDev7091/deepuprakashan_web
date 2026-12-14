@@ -1,0 +1,98 @@
+/* =========================================================
+   DEEPU PRAKASHAN - DOWNLOAD MOBILE APP BANNER (REM SCALE)
+   ========================================================= */
+.dp-app-banner {
+  background: #C9D6DF;
+  padding: 3.5rem 0;
+}
+
+.dp-app-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 2.25rem;
+  align-items: center;
+}
+
+.dp-qr-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.dp-app-heading {
+  text-align: center;
+  margin-bottom: 0.25rem;
+}
+
+.dp-play-badge {
+  height: 3.3rem;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.dp-play-badge:hover {
+  transform: scale(1.06);
+}
+
+.dp-qr-img {
+  width: 11.5rem;
+  height: 11.5rem;
+  background: #FFFFFF;
+  padding: 0.6rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.dp-qr-img:hover {
+  transform: scale(1.05);
+}
+
+.dp-app-screens {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.dp-phone-mock {
+  width: 12rem;
+  height: 21rem;
+  object-fit: cover;
+  border-radius: 1.15rem;
+  border: 0.25rem solid #FFFFFF;
+  box-shadow: 0 0.85rem 1.75rem rgba(0, 0, 0, 0.15);
+  transition: transform 0.35s ease;
+}
+
+.dp-phone-mock:hover {
+  transform: translateY(-0.5rem) scale(1.03);
+}
+
+@media (max-width: 768px) {
+  .dp-app-banner {
+    padding: 2.5rem 0;
+  }
+
+  .dp-app-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .dp-phone-mock {
+    width: 9rem;
+    height: 15.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .dp-app-screens {
+    gap: 0.75rem;
+  }
+
+  .dp-phone-mock {
+    width: 8rem;
+    height: 13.5rem;
+  }
+}

@@ -1,0 +1,68 @@
+/* =========================================================
+   DEEPU PRAKASHAN - ABOUT US PAGE (REM RESPONSIVE SCALE)
+   ========================================================= */
+
+.dp-about-section {
+  background: #FFFFFF;
+  padding: 3rem 0 4rem 0;
+  animation: dpFadeUp 0.45s ease both;
+}
+
+.dp-about-header {
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.85rem;
+  border-bottom: 0.0625rem solid var(--dp-border, #E2E8F0);
+}
+
+.dp-about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 74rem;
+}
+
+.dp-about-para {
+  margin: 0;
+  line-height: 1.75;
+  color: #334155;
+  font-size: 0.98rem;
+  font-weight: 400;
+}
+
+.dp-about-para strong {
+  color: #0F172A;
+  font-weight: 700;
+}
+
+/* =========================================================
+   RESPONSIVE BREAKPOINTS (TABLET & MOBILE)
+   ========================================================= */
+@media (max-width: 768px) {
+  .dp-about-section {
+    padding: 2rem 0 2.75rem 0;
+  }
+
+  .dp-about-header {
+    padding-bottom: 0.85rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .dp-about-content {
+    gap: 1rem;
+  }
+
+  .dp-about-para {
+    font-size: 0.92rem;
+    line-height: 1.65;
+  }
+}
+
+@media (max-width: 480px) {
+  .dp-about-section {
+    padding: 1.5rem 0 2.25rem 0;
+  }
+
+  .dp-about-para {
+    font-size: 0.88rem;
+  }
+}
