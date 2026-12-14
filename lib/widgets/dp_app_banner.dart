@@ -2,7 +2,6 @@
 
 import 'package:jaspr/dom.dart' hide Color;
 import 'package:jaspr/jaspr.dart';
-
 import '../constants/rs_color.dart';
 import 'style/rs_style.dart';
 import 'style/rs_t_i_b.dart';
