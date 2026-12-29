@@ -1,0 +1,102 @@
+/* =========================================================
+   DEEPU PRAKASHAN - FOOTER (REM SCALE)
+   ========================================================= */
+.dp-footer {
+  background: #024557;
+  color: #E2E8F0;
+  padding: 3.25rem 0 1.25rem 0;
+}
+
+.dp-footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1.2fr 0.8fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  align-items: start;
+}
+
+.dp-footer-info-list {
+  margin-top: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.dp-footer-links-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem 1.5rem;
+  margin-top: 0.85rem;
+}
+
+.dp-footer-links-2col a {
+  color: #E2E8F0;
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+.dp-footer-links-2col a:hover {
+  color: #F5B700;
+  transform: translateX(0.2rem);
+}
+
+.dp-footer-app-box {
+  display: flex;
+  justify-content: center;
+}
+
+.dp-footer-app-img {
+  width: auto;
+  max-width: 100%;
+  height: 19.5rem;
+  display: block;
+  object-fit: contain;
+  border-radius: 1rem;
+  border: 0.1875rem solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0.65rem 1.5rem rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.dp-footer-app-img:hover {
+  transform: translateY(-0.35rem) scale(1.03);
+}
+
+.dp-footer-bottom {
+  border-top: 0.0625rem solid rgba(255, 255, 255, 0.15);
+  padding-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 768px) {
+  .dp-footer {
+    padding: 2.5rem 0 1.25rem 0;
+  }
+
+  .dp-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .dp-footer-bottom {
+    justify-content: center;
+    text-align: center;
+  }
+}
+@keyframes dpFooterFadeIn {
+  from {
+    opacity: 0.35;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.dp-footer-slide-fade {
+  animation: dpFooterFadeIn 0.45s ease;
+}
